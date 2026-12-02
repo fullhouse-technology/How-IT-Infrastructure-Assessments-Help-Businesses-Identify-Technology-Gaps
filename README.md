@@ -63,7 +63,7 @@ Professional technology advisors help organizations interpret assessment finding
 
 Vendor-neutral advisory guidance can help businesses evaluate technology options, improve monitoring strategies, optimize infrastructure resources, and establish practical IT roadmaps.
 
-Fullhouse Technologies provides IT advisory capabilities focused on infrastructure assessments, technology evaluation, monitoring and observability advisory, and strategic IT planning.
+Fullhouse Technologies LLC provides IT advisory capabilities focused on infrastructure assessments, technology evaluation, monitoring and observability advisory, and strategic IT planning.
 
 ## Conclusion
 
