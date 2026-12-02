@@ -71,6 +71,3 @@ IT infrastructure assessments help businesses understand their existing technolo
 
 By evaluating current systems and developing actionable recommendations, organizations can make better technology decisions and build infrastructure environments that support long-term business objectives.
 
-**Explore Fullhouse Technologies Advisory Services:**
-
-https://fhtechllc.com/services/advisory-services
